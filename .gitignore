@@ -1,1 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+venv/
+*.egg-info/
 **/venv/
+
+# OS
+.DS_Store
+
+# 노트북/IDE
+.ipynb_checkpoints/
+.vscode/
